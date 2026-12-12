@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Job board application analysis
 July–September 2026 | Synthetic dataset
 
@@ -9,3 +10,6 @@ Remove six exact duplicate rows; verify unique application IDs. Normalize nine w
 
 ## AI disclosure
 ChatGPT generated the Python analysis, chart code, documentation and first draft of the manager note, and executed the analysis on the supplied synthetic CSV. It adjusted cleaning to observed duplicates, missing sources and inconsistent work-mode labels, and retained missing replies. No external data was used. The submitting candidate should independently rerun and review the work and document any changes they personally make before submission.
+=======
+# Job-Analysis
+>>>>>>> b8d69d4f39f88a88c39d77bf96fc6b5b0ffe86e3
